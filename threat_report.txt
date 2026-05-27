@@ -1,0 +1,49 @@
+
+==================================================
+        THREAT INTELLIGENCE COLLECTION REPORT
+==================================================
+
+Generated Time:
+2026-05-27 08:07:34
+
+SUMMARY
+--------------------------------------------------
+Total Sources Checked      : 3
+Total Articles Collected   : 10
+
+THREAT INTELLIGENCE SOURCES
+--------------------------------------------------
+1. The Hacker News
+   https://thehackernews.com/
+
+2. Krebs on Security
+   https://krebsonsecurity.com/
+
+3. SecurityWeek
+   https://www.securityweek.com/
+
+
+OUTPUT FILES
+--------------------------------------------------
+CSV Output     : threats.csv
+Excel Output   : threats.xlsx
+Report Output  : threat_report.txt
+
+NOTE
+--------------------------------------------------
+This tool collects recent cybersecurity threat intelligence
+from multiple public security news sources and exports the
+results into structured CSV and Excel formats.
+
+
+
+
+
+
+
+
+
+
+
+
+
